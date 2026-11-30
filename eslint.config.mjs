@@ -51,6 +51,16 @@ export default [
     files: ['**/*.js'],
     languageOptions: {
       parser: babelParser,
+      parserOptions: {
+        requireConfigFile: false,
+        // babel.config.cjs uses async plugins (babel-plugin-ember-template-compilation@4),
+        // which can't run in ESLint's synchronous parser. Parsing needs no transforms.
+        babelOptions: {
+          configFile: false,
+          babelrc: false,
+          parserOpts: { plugins: ['decorators'] },
+        },
+      },
     },
   },
   {
