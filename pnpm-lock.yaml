@@ -120,8 +120,8 @@ importers:
         specifier: ^10.1.8
         version: 10.1.8(eslint@9.38.0)
       eslint-plugin-ember:
-        specifier: ^13.11.4
-        version: 13.11.4(@babel/eslint-parser@7.29.13(@babel/core@7.29.13)(eslint@9.38.0))(eslint@9.38.0)(typescript@5.9.3)
+        specifier: ^13.11.6
+        version: 13.11.6(@babel/eslint-parser@7.29.13(@babel/core@7.29.13)(eslint@9.38.0))(eslint@9.38.0)(typescript@5.9.3)
       eslint-plugin-n:
         specifier: ^18.5.0
         version: 18.5.0(eslint@9.38.0)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
@@ -2561,9 +2561,6 @@ packages:
   '@types/esrecurse@4.3.1':
     resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
 
-  '@types/estree@1.0.10':
-    resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
-
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
@@ -2591,8 +2588,8 @@ packages:
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
-  '@typescript-eslint/tsconfig-utils@8.73.0':
-    resolution: {integrity: sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==}
+  '@typescript-eslint/tsconfig-utils@8.74.0':
+    resolution: {integrity: sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
@@ -3982,8 +3979,8 @@ packages:
     peerDependencies:
       eslint: '>=7.0.0'
 
-  eslint-plugin-ember@13.11.4:
-    resolution: {integrity: sha512-3s7VWMh6OGztqdsnmoeJApAlYpypFb9c73y5KTaJ+7nV/Ot11sLvzTJm56TiJhE+OheixkwYkctByRoTt45PVQ==}
+  eslint-plugin-ember@13.11.6:
+    resolution: {integrity: sha512-xOby4hD9TueyD1/g5RGXM8AdndmBTx9kz8F0jNzME0kkO/rBq0qi9bjoywCMYQN00WsoAxAAuHfDNn2E7TpRfw==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -9846,8 +9843,6 @@ snapshots:
 
   '@types/esrecurse@4.3.1': {}
 
-  '@types/estree@1.0.10': {}
-
   '@types/estree@1.0.11': {}
 
   '@types/estree@1.0.8': {}
@@ -9872,7 +9867,7 @@ snapshots:
     dependencies:
       '@types/node': 26.6.5
 
-  '@typescript-eslint/tsconfig-utils@8.73.0(typescript@5.9.3)':
+  '@typescript-eslint/tsconfig-utils@8.74.0(typescript@5.9.3)':
     dependencies:
       typescript: 5.9.3
 
@@ -11409,7 +11404,7 @@ snapshots:
   ember-eslint-parser@0.16.1(@babel/eslint-parser@7.29.13(@babel/core@7.29.13)(eslint@9.38.0))(typescript@5.9.3):
     dependencies:
       '@glimmer/syntax': 0.97.0
-      '@typescript-eslint/tsconfig-utils': 8.73.0(typescript@5.9.3)
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@5.9.3)
       content-tag: 4.3.0
       ember-estree: 0.9.0
       eslint-scope: 9.1.2
@@ -11697,7 +11692,7 @@ snapshots:
     dependencies:
       eslint: 9.38.0
 
-  eslint-plugin-ember@13.11.4(@babel/eslint-parser@7.29.13(@babel/core@7.29.13)(eslint@9.38.0))(eslint@9.38.0)(typescript@5.9.3):
+  eslint-plugin-ember@13.11.6(@babel/eslint-parser@7.29.13(@babel/core@7.29.13)(eslint@9.38.0))(eslint@9.38.0)(typescript@5.9.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
@@ -11763,7 +11758,7 @@ snapshots:
   eslint-scope@9.1.2:
     dependencies:
       '@types/esrecurse': 4.3.1
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       esrecurse: 4.3.0
       estraverse: 5.3.0
 
