@@ -48,8 +48,8 @@ importers:
         specifier: ^1.21.4
         version: 1.21.4(@babel/core@7.29.16)
       '@embroider/router':
-        specifier: ^4.0.0
-        version: 4.0.0(@embroider/core@4.6.10)
+        specifier: ^4.0.1
+        version: 4.0.1(@embroider/core@4.6.10)
       '@embroider/vite':
         specifier: ^1.8.2
         version: 1.8.2(@babel/core@7.29.16)(@embroider/core@4.6.10)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.2)(terser@5.51.4)(yaml@2.9.1))
@@ -1429,8 +1429,8 @@ packages:
     resolution: {integrity: sha512-WFsw8nQpHZiWGEDYpa/A79KEFfTisqteXbY+jg9eZiww1r1G+LZvsmdszDp86TkotUSCqrMbK/ewn0jR1CJmqg==}
     engines: {node: 12.* || 14.* || >= 16}
 
-  '@embroider/router@4.0.0':
-    resolution: {integrity: sha512-KfQTBjSDCPvD+SGn5OnoCELa9WU9h2VtY8wVdkyMRgSPJpZnwM6xqpq6qkBPw1DnFZnfwv+kVsGXnkjBUst60g==}
+  '@embroider/router@4.0.1':
+    resolution: {integrity: sha512-lhN1ljhMdk4/q7jxB8VD7LdhTZwxaH5V5gfQKuxv16A+WI/0rserdNHHcQ7nIqZyI0Z7+FKCCX9/ZdTsT9CZfw==}
     peerDependencies:
       '@embroider/core': ^2.0.0||^3.0.0||^4.0.0-alpha.0
     peerDependenciesMeta:
@@ -8844,7 +8844,7 @@ snapshots:
       mem: 8.1.1
       resolve.exports: 2.0.4
 
-  '@embroider/router@4.0.0(@embroider/core@4.6.10)':
+  '@embroider/router@4.0.1(@embroider/core@4.6.10)':
     dependencies:
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.11.0
