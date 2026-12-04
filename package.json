@@ -40,7 +40,7 @@
     "@ember/test-waiters": "^4.1.2",
     "@embroider/macros": "^1.21.4",
     "@embroider/core": "^4.6.10",
-    "@embroider/vite": "^1.8.2",
+    "@embroider/vite": "^1.8.3",
     "@embroider/compat": "^4.1.30",
     "@embroider/router": "^4.0.1",
     "@embroider/config-meta-loader": "^1.0.1",
