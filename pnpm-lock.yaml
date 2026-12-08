@@ -34,13 +34,13 @@ importers:
         version: 4.1.2
       '@embroider/compat':
         specifier: ^4.1.30
-        version: 4.1.30(@embroider/core@4.6.10)
+        version: 4.1.30(@embroider/core@4.6.11)
       '@embroider/config-meta-loader':
         specifier: ^1.0.1
         version: 1.0.1
       '@embroider/core':
-        specifier: ^4.6.10
-        version: 4.6.10
+        specifier: ^4.6.11
+        version: 4.6.11
       '@embroider/legacy-inspector-support':
         specifier: ^0.1.3
         version: 0.1.3
@@ -49,10 +49,10 @@ importers:
         version: 1.21.4(@babel/core@7.29.17)
       '@embroider/router':
         specifier: ^4.0.1
-        version: 4.0.1(@embroider/core@4.6.10)
+        version: 4.0.1(@embroider/core@4.6.11)
       '@embroider/vite':
         specifier: ^1.8.3
-        version: 1.8.3(@babel/core@7.29.17)(@embroider/core@4.6.10)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 1.8.3(@babel/core@7.29.17)(@embroider/core@4.6.11)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.2)(terser@5.51.4)(yaml@2.9.1))
       '@eslint/js':
         specifier: ^9.39.5
         version: 9.39.5
@@ -362,11 +362,6 @@ packages:
 
   '@babel/parser@7.29.17':
     resolution: {integrity: sha512-I+0olVqWMm9bimQJc/5B3jn1nivNDXtnMtDVs07XdHzZLcWa2N/mlCTPmAsQg95QcKoXSuFD2Yz4fwdtoyk7DQ==}
-    engines: {node: '>=6.0.0'}
-    hasBin: true
-
-  '@babel/parser@7.29.9':
-    resolution: {integrity: sha512-CjXrNHTnvqBVqHgdBysY3vk2T8tpJHb5/RMeHJBTyVa9xgugCB0CJTx/3oO8RV2QRQP391RWpB7D6hLjm8V9uA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -1245,10 +1240,6 @@ packages:
     resolution: {integrity: sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/traverse@7.29.10':
-    resolution: {integrity: sha512-B3lYAs2nkKskbgQ1nfy8Ma9ao9Q1rntTAQHrzzyDuj+TSO+X3le6PfWwqDvodsb+OumE10eMFfuMCTQSQ5iuIQ==}
-    engines: {node: '>=6.9.0'}
-
   '@babel/traverse@7.29.15':
     resolution: {integrity: sha512-ZfawBo2i8vvt+BTt37dWDKBPjUfm/H+bw+ltwsCRhW7gPtyNVwUXuNo54eO2Xo+P4VXpalPFfFISbBTRKC8SOQ==}
     engines: {node: '>=6.9.0'}
@@ -1433,8 +1424,8 @@ packages:
     resolution: {integrity: sha512-dCnFKo9HajfexgizXjAmhDM4y2J8bDRCI9fcvkRp/d1yNcTKD0E189/9373w9WD5rp+RBuT5EiEz/5b8sy6sOA==}
     engines: {node: 12.* || 14.* || >= 16}
 
-  '@embroider/core@4.6.10':
-    resolution: {integrity: sha512-brgR9HIswY924zzFpORWd+g97tk8XFvILd3pf0GniVMBmoblsPRvlGG2K+yDAHMQm3ike1alrhUQTwoWrx/+RA==}
+  '@embroider/core@4.6.11':
+    resolution: {integrity: sha512-jEbzgoeQUnf2f4jhCEVn6nX0fMBLp2yDfg09ejO7q8flWYlF8cEO97xfIbU9KMd80RKvvtuenxjQl7DDCHA46g==}
     engines: {node: '>= 20.19.*'}
 
   '@embroider/legacy-inspector-support@0.1.3':
@@ -6067,8 +6058,8 @@ packages:
     resolution: {integrity: sha512-eflK8wEtyOE6+hsaRVPxvUKYCpRgzLqDTb8krvAsRIwOGlHoSgYLgBXoubGgLd2fT41/OUYdb48v4k4WWHQurA==}
     engines: {node: '>= 10.13.0'}
 
-  schema-utils@4.8.5:
-    resolution: {integrity: sha512-K1RRP7aTUAY2lGXNzPwjMK6AMMzbETdpF3pTPMEnH/RrpmPx6K1X47/gSebrV+1I9pRcgpwZwqpYBlyZAsliiw==}
+  schema-utils@4.8.6:
+    resolution: {integrity: sha512-p1AakpIb7UaoNejuUDx3I4Szh1rRrTurfbHpdyeUvOLWeZ+2D93xepCWWb1bhA9l/Ca0msnHIxtRAVXknESeHA==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -6431,6 +6422,10 @@ packages:
 
   tapable@2.3.4:
     resolution: {integrity: sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==}
+    engines: {node: '>=6'}
+
+  tapable@2.3.5:
+    resolution: {integrity: sha512-d3v8XoKcB6f2Ez2phHYI8ywkzkSoApnmrgnEkd9JWSZAaWpUI9xWYJFpe1Qorw+iUCnPGAXSZzCQXxmsMib8IA==}
     engines: {node: '>=6'}
 
   terser-webpack-plugin@5.6.1:
@@ -7264,10 +7259,6 @@ snapshots:
       '@babel/types': 7.29.17
 
   '@babel/parser@7.29.17':
-    dependencies:
-      '@babel/types': 7.29.17
-
-  '@babel/parser@7.29.9':
     dependencies:
       '@babel/types': 7.29.17
 
@@ -8450,18 +8441,6 @@ snapshots:
       '@babel/parser': 7.29.17
       '@babel/types': 7.29.17
 
-  '@babel/traverse@7.29.10':
-    dependencies:
-      '@babel/code-frame': 7.29.17
-      '@babel/generator': 7.29.17
-      '@babel/helper-globals': 7.29.7
-      '@babel/parser': 7.29.17
-      '@babel/template': 7.29.17
-      '@babel/types': 7.29.17
-      debug: 4.4.3
-    transitivePeerDependencies:
-      - supports-color
-
   '@babel/traverse@7.29.15':
     dependencies:
       '@babel/code-frame': 7.29.17
@@ -8789,7 +8768,7 @@ snapshots:
 
   '@embroider/addon-shim@1.11.0': {}
 
-  '@embroider/compat@4.1.30(@embroider/core@4.6.10)':
+  '@embroider/compat@4.1.30(@embroider/core@4.6.11)':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.17
@@ -8800,7 +8779,7 @@ snapshots:
       '@babel/preset-env': 7.29.14(@babel/core@7.29.17)
       '@babel/runtime': 7.29.17
       '@babel/traverse': 7.29.15
-      '@embroider/core': 4.6.10
+      '@embroider/core': 4.6.11
       '@embroider/macros': 1.21.4(@babel/core@7.29.17)
       '@types/babel__code-frame': 7.27.0
       assert-never: 1.4.0
@@ -8844,11 +8823,11 @@ snapshots:
 
   '@embroider/config-meta-loader@1.0.1': {}
 
-  '@embroider/core@4.6.10':
+  '@embroider/core@4.6.11':
     dependencies:
       '@babel/core': 7.29.17
-      '@babel/parser': 7.29.9
-      '@babel/traverse': 7.29.10
+      '@babel/parser': 7.29.17
+      '@babel/traverse': 7.29.17
       '@embroider/macros': 1.21.4(@babel/core@7.29.17)
       '@embroider/reverse-exports': 0.2.0
       '@embroider/shared-internals': 3.2.1
@@ -8867,10 +8846,10 @@ snapshots:
       js-string-escape: 1.0.1
       jsdom: 25.0.1
       lodash: 4.18.1
-      resolve: 1.22.13
+      resolve: 1.22.14
       resolve-package-path: 4.0.3
       resolve.exports: 2.0.4
-      semver: 7.8.5
+      semver: 7.8.6
       typescript-memoize: 1.1.1
       walk-sync: 3.0.0
     transitivePeerDependencies:
@@ -8905,12 +8884,12 @@ snapshots:
       mem: 8.1.1
       resolve.exports: 2.0.4
 
-  '@embroider/router@4.0.1(@embroider/core@4.6.10)':
+  '@embroider/router@4.0.1(@embroider/core@4.6.11)':
     dependencies:
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.11.0
     optionalDependencies:
-      '@embroider/core': 4.6.10
+      '@embroider/core': 4.6.11
     transitivePeerDependencies:
       - supports-color
 
@@ -8949,9 +8928,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.3(@babel/core@7.29.17)(@embroider/core@4.6.10)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.2)(terser@5.51.4)(yaml@2.9.1))':
+  '@embroider/vite@1.8.3(@babel/core@7.29.17)(@embroider/core@4.6.11)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.2)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
-      '@embroider/core': 4.6.10
+      '@embroider/core': 4.6.11
       '@embroider/macros': 1.21.4(@babel/core@7.29.17)
       '@embroider/reverse-exports': 0.2.0
       assert-never: 1.4.0
@@ -10203,7 +10182,7 @@ snapshots:
       '@babel/compat-data': 7.29.7
       '@babel/core': 7.29.17
       '@babel/helper-define-polyfill-provider': 0.6.8(@babel/core@7.29.17)
-      semver: 6.3.2
+      semver: 6.3.1
     transitivePeerDependencies:
       - supports-color
 
@@ -11469,7 +11448,7 @@ snapshots:
   enhanced-resolve@5.27.2:
     dependencies:
       graceful-fs: 4.2.12
-      tapable: 2.3.4
+      tapable: 2.3.5
 
   ensure-posix-path@1.1.1: {}
 
@@ -13931,7 +13910,7 @@ snapshots:
       ajv-formats: 2.1.1(ajv@8.18.0)
       ajv-keywords: 5.1.0(ajv@8.18.0)
 
-  schema-utils@4.8.5(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12)):
+  schema-utils@4.8.6(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
@@ -14398,11 +14377,13 @@ snapshots:
 
   tapable@2.3.4: {}
 
+  tapable@2.3.5: {}
+
   terser-webpack-plugin@5.6.1(esbuild@0.27.2)(postcss@8.5.12)(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
-      schema-utils: 4.8.5(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12))
+      schema-utils: 4.8.6(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12))
       terser: 5.51.4
       webpack: 5.102.1(esbuild@0.27.2)(postcss@8.5.12)
     optionalDependencies:
@@ -14831,8 +14812,8 @@ snapshots:
       loader-runner: 4.3.2
       mime-types: 2.1.35
       neo-async: 2.6.2
-      schema-utils: 4.8.5(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12))
-      tapable: 2.3.4
+      schema-utils: 4.8.6(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12))
+      tapable: 2.3.5
       terser-webpack-plugin: 5.6.1(esbuild@0.27.2)(postcss@8.5.12)(webpack@5.102.1(esbuild@0.27.2)(postcss@8.5.12))
       watchpack: 2.6.4
       webpack-sources: 3.7.1
