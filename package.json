@@ -30,7 +30,7 @@
     "./*": "./app/*"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
+    "@babel/core": "^7.29.19",
     "@babel/runtime": "^8.1.5",
     "@babel/plugin-transform-runtime": "^7.29.17",
     "@babel/eslint-parser": "^8.1.5",
