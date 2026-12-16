@@ -91,7 +91,7 @@ importers:
         version: 5.9.1(@babel/core@7.29.19)(@ember/test-helpers@5.8.1(@babel/core@7.29.19))(@ember/test-waiters@4.1.2)(qunit@2.26.0)
       ember-load-initializers:
         specifier: ^3.0.1
-        version: 3.0.1(ember-source@7.4.2(@glimmer/component@2.2.1))
+        version: 3.0.1(ember-source@7.5.0(@glimmer/component@2.2.1))
       ember-modifier:
         specifier: ^4.3.0
         version: 4.3.0(@babel/core@7.29.19)
@@ -105,8 +105,8 @@ importers:
         specifier: ^13.3.0
         version: 13.3.0
       ember-source:
-        specifier: ~7.4.2
-        version: 7.4.2(@glimmer/component@2.2.1)
+        specifier: ~7.5.0
+        version: 7.5.0(@glimmer/component@2.2.1)
       ember-template-lint:
         specifier: ^7.9.4
         version: 7.9.4
@@ -3845,12 +3845,12 @@ packages:
   ember-rfc176-data@0.3.18:
     resolution: {integrity: sha512-JtuLoYGSjay1W3MQAxt3eINWXNYYQliK90tLwtb8aeCuQK8zKGCRbBodVIrkcTqshULMnRuTOS6t1P7oQk3g6Q==}
 
-  ember-router-generator@2.0.0:
-    resolution: {integrity: sha512-89oVHVJwmLDvGvAUWgS87KpBoRhy3aZ6U0Ql6HOmU4TrPkyaa8pM0W81wj9cIwjYprcQtN9EwzZMHnq46+oUyw==}
+  ember-router-generator@2.0.1:
+    resolution: {integrity: sha512-C7uR6fhxI4lom3CO8aAiRoQSnttU2N7UAUbX0AAjIP1LJPi4UUnuMglsQ2BNCSM7d5vnwgYqfuq/uQ3EO1afuw==}
     engines: {node: 8.* || 10.* || >= 12}
 
-  ember-source@7.4.2:
-    resolution: {integrity: sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==}
+  ember-source@7.5.0:
+    resolution: {integrity: sha512-Fbyk2KhEk53tRnV/sIvwhdyOQv7PhZVjO6HUqB8sd2y9TrD4oI6OG5V1ZDCBYECnJWmIxAATVUah1XfTg2HeUg==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
@@ -5852,8 +5852,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  recast@0.18.10:
-    resolution: {integrity: sha512-XNvYvkfdAN9QewbrxeTOjgINkdY/odTgTS56ZNEWL9Ml0weT4T3sFtvnTuF+Gxyu46ANcRm1ntrF6F5LAJPAaQ==}
+  recast@0.19.1:
+    resolution: {integrity: sha512-8FCjrBxjeEU2O6I+2hyHyBFH1siJbMBLwIRvVr1T3FD2cL754sOaJDsJ/8h3xYltasbJ8jqWRIhMuDGBSiSbjw==}
     engines: {node: '>= 4'}
 
   redeyed@1.0.1:
@@ -6185,11 +6185,8 @@ packages:
   silent-error@1.1.1:
     resolution: {integrity: sha512-n4iEKyNcg4v6/jpb3c0/iyH2G1nzUNl7Gpqtn/mHIJK9S/q/7MCfoO4rwVOoO59qPFIc0hVHvMbiOJ0NdtxKKw==}
 
-  simple-html-tokenizer@0.5.11:
-    resolution: {integrity: sha512-C2WEK/Z3HoSFbYq8tI7ni3eOo/NneSPRoPpcM7WdLjFOArFuyXEjAoCdOC3DgMfRyziZQ1hCNR4mrNdWEvD0og==}
-
-  simple-html-tokenizer@1.0.0:
-    resolution: {integrity: sha512-ydo9dHOcttfRxVWBglPk7jcBucsuva2zN+5SmUO5eXgUBlxFCZ9CwYEpF30ESzfKsckimVQE+GIbfsgM3mgSdQ==}
+  simple-html-tokenizer@1.0.1:
+    resolution: {integrity: sha512-cqZBK+fihTxHqnmJqNwu8yA/0ZHywi98QpfPgNJco/1TGpTdjWHUGLgGofKO9rYIdUjbrSH7pGxpmX5N4PjMbw==}
     engines: {node: '>= 20.19'}
 
   slash@3.0.0:
@@ -7196,7 +7193,7 @@ snapshots:
       '@babel/core': 7.29.19
       '@babel/helper-annotate-as-pure': 7.29.17
       '@babel/helper-wrap-function': 7.29.15
-      '@babel/traverse': 7.29.15
+      '@babel/traverse': 7.29.18
     transitivePeerDependencies:
       - supports-color
 
@@ -7220,7 +7217,7 @@ snapshots:
 
   '@babel/helper-skip-transparent-expression-wrappers@7.29.13':
     dependencies:
-      '@babel/traverse': 7.29.15
+      '@babel/traverse': 7.29.18
       '@babel/types': 7.29.18
     transitivePeerDependencies:
       - supports-color
@@ -7256,7 +7253,7 @@ snapshots:
   '@babel/helper-wrap-function@7.29.15':
     dependencies:
       '@babel/template': 7.29.17
-      '@babel/traverse': 7.29.15
+      '@babel/traverse': 7.29.18
       '@babel/types': 7.29.18
     transitivePeerDependencies:
       - supports-color
@@ -7298,7 +7295,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7376,7 +7373,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7493,7 +7490,7 @@ snapshots:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-remap-async-to-generator': 7.29.7(@babel/core@7.29.19)
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7580,7 +7577,7 @@ snapshots:
       '@babel/helper-globals': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-replace-supers': 7.29.7(@babel/core@7.29.19)
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7618,7 +7615,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7774,7 +7771,7 @@ snapshots:
       '@babel/core': 7.29.19
       '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7872,7 +7869,7 @@ snapshots:
       '@babel/helper-module-transforms': 7.29.17(@babel/core@7.29.19)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7980,7 +7977,7 @@ snapshots:
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/plugin-transform-destructuring': 7.29.13(@babel/core@7.29.19)
       '@babel/plugin-transform-parameters': 7.29.7(@babel/core@7.29.19)
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -9201,7 +9198,7 @@ snapshots:
 
   '@glimmer/syntax@0.97.0':
     dependencies:
-      simple-html-tokenizer: 1.0.0
+      simple-html-tokenizer: 1.0.1
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -11398,9 +11395,9 @@ snapshots:
       content-tag: 4.3.0
       oxc-parser: 0.130.0
 
-  ember-load-initializers@3.0.1(ember-source@7.4.2(@glimmer/component@2.2.1)):
+  ember-load-initializers@3.0.1(ember-source@7.5.0(@glimmer/component@2.2.1)):
     dependencies:
-      ember-source: 7.4.2(@glimmer/component@2.2.1)
+      ember-source: 7.5.0(@glimmer/component@2.2.1)
 
   ember-modifier@4.3.0(@babel/core@7.29.19):
     dependencies:
@@ -11426,15 +11423,15 @@ snapshots:
 
   ember-rfc176-data@0.3.18: {}
 
-  ember-router-generator@2.0.0:
+  ember-router-generator@2.0.1:
     dependencies:
       '@babel/parser': 7.29.19
       '@babel/traverse': 7.29.18
-      recast: 0.18.10
+      recast: 0.19.1
     transitivePeerDependencies:
       - supports-color
 
-  ember-source@7.4.2(@glimmer/component@2.2.1):
+  ember-source@7.5.0(@glimmer/component@2.2.1):
     dependencies:
       '@babel/core': 7.29.19
       '@embroider/addon-shim': 1.11.0
@@ -11448,12 +11445,12 @@ snapshots:
       ember-cli-path-utils: 1.0.0
       ember-cli-string-utils: 1.1.0
       ember-cli-typescript-blueprint-polyfill: 0.1.0
-      ember-router-generator: 2.0.0
+      ember-router-generator: 2.0.1
       inflection: 2.0.1
       route-recognizer: 0.3.4
       semver: 7.8.6
       silent-error: 1.1.1
-      simple-html-tokenizer: 0.5.11
+      simple-html-tokenizer: 1.0.1
     transitivePeerDependencies:
       - supports-color
 
@@ -13645,7 +13642,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  recast@0.18.10:
+  recast@0.19.1:
     dependencies:
       ast-types: 0.13.3
       esprima: 4.0.1
@@ -14074,9 +14071,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  simple-html-tokenizer@0.5.11: {}
-
-  simple-html-tokenizer@1.0.0: {}
+  simple-html-tokenizer@1.0.1: {}
 
   slash@3.0.0: {}
 
