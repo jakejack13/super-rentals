@@ -27,5 +27,8 @@ setupDeprecationWorkflow({
      */
     { handler: 'silence', matchId: 'ember-data:deprecate-legacy-imports' },
     { handler: 'silence', matchId: 'warp-drive.deprecate-tracking-package' },
+    { handler: 'silence', matchId: 'deprecate-array-computed-macros' },
+    { handler: 'silence', matchId: 'deprecate-computed-macros' },
+    { handler: 'silence', matchId: 'deprecate-ember-utils' },
   ],
 });
