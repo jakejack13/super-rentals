@@ -62,9 +62,18 @@ importers:
       '@rollup/plugin-babel':
         specifier: ^7.2.1
         version: 7.2.1(@babel/core@7.29.19)(rollup@4.59.0)
+      '@warp-drive/core':
+        specifier: ~5.9.1
+        version: 5.9.1(@babel/core@7.29.19)
       '@warp-drive/ember':
         specifier: ~5.9.1
         version: 5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2)
+      '@warp-drive/json-api':
+        specifier: ~5.9.1
+        version: 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
+      '@warp-drive/utilities':
+        specifier: ~5.9.1
+        version: 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
       babel-plugin-ember-template-compilation:
         specifier: ^4.0.2
         version: 4.0.2
@@ -86,12 +95,9 @@ importers:
       ember-cli-deprecation-workflow:
         specifier: ^4.0.1
         version: 4.0.1(@babel/core@7.29.19)
-      ember-data:
-        specifier: ~5.9.1
-        version: 5.9.1(@babel/core@7.29.19)(@ember/test-helpers@5.8.1(@babel/core@7.29.19))(@ember/test-waiters@4.1.2)(qunit@2.26.0)
       ember-load-initializers:
         specifier: ^3.0.1
-        version: 3.0.1(ember-source@7.4.2(@glimmer/component@2.2.1))
+        version: 3.0.1(ember-source@7.5.0(@glimmer/component@2.2.1))
       ember-modifier:
         specifier: ^4.3.0
         version: 4.3.0(@babel/core@7.29.19)
@@ -105,8 +111,8 @@ importers:
         specifier: ^13.3.0
         version: 13.3.0
       ember-source:
-        specifier: ~7.4.2
-        version: 7.4.2(@glimmer/component@2.2.1)
+        specifier: ~7.5.0
+        version: 7.5.0(@glimmer/component@2.2.1)
       ember-template-lint:
         specifier: ^7.9.4
         version: 7.9.4
@@ -1385,57 +1391,8 @@ packages:
   '@dual-bundle/import-meta-resolve@4.2.1':
     resolution: {integrity: sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg==}
 
-  '@ember-data/adapter@5.9.1':
-    resolution: {integrity: sha512-dEebjDOuRmthFh2sQZvglRqXfnszbwPw1n/0S8/pJEQ78FULW4B+QOj4zAOSgFhI6RNozU3fjekwfukURssSjA==}
-
-  '@ember-data/debug@5.9.1':
-    resolution: {integrity: sha512-dXU7hkkGa004YEwS/TXp6YrEmT+vxvuzJ06titISQhY8HrlzsEjRWCoIbNGDcyqPlEZbBXZqftdePmqpN/5v0g==}
-
-  '@ember-data/graph@5.9.1':
-    resolution: {integrity: sha512-CDlLASleZFTn7y61PnX4PpZzeVQ/anbsk8wqVT8Wx2nAHkUFcZ9fL1BTZbwjaFpVAznreyZDHsQHHt8mRa5GvA==}
-
-  '@ember-data/json-api@5.9.1':
-    resolution: {integrity: sha512-UzjYMmxJrcn512uy7evwcXcPSTYfA3LLmjIKoZ4QsU6OVSaLEWLvxWGjFwmfp98b1EwIQIb9fCvGHacKeZlepQ==}
-
-  '@ember-data/legacy-compat@5.9.1':
-    resolution: {integrity: sha512-zrfX+4m6sK8vcIyIN2kPBaVcURKLwRfe9+zJQqyHriIErS2N9R4Kjnr5xZcr+4Nk/Jo4Y0mA3ZgKdrr3BiUkyQ==}
-
-  '@ember-data/model@5.9.1':
-    resolution: {integrity: sha512-SbU1zxt1yl+CxYL8edsc2JELEVTi/RbG2tEzXgqXodrTi5oA4+yzo4too9wtrFSggztb5iaxPotsj61R0XDQUQ==}
-
-  '@ember-data/request-utils@5.9.1':
-    resolution: {integrity: sha512-43mV+UhuVWwOqWOKxuC+2WAc3xvhCaNt9oxKbenOLBSpUuiKlNFBqRfxKfR2mbftC6IyEiqJkG9K39WYN2UAKw==}
-    peerDependencies:
-      ember-inflector: ^4.0.2 || ^5.0.0 || ^6.0.0
-    peerDependenciesMeta:
-      ember-inflector:
-        optional: true
-
-  '@ember-data/request@5.9.1':
-    resolution: {integrity: sha512-r96A+Dy9OVvOBhZXD1hNVjmQci6M6p6ezkP2N+i47EGkrrajFRBjlmxaa9aA3kbu8NIDM3mhFQSPeYuCAsBNmw==}
-
   '@ember-data/rfc395-data@0.0.4':
     resolution: {integrity: sha512-tGRdvgC9/QMQSuSuJV45xoyhI0Pzjm7A9o/MVVA3HakXIImJbbzx/k/6dO9CUEQXIyS2y0fW6C1XaYOG7rY0FQ==}
-
-  '@ember-data/serializer@5.9.1':
-    resolution: {integrity: sha512-SheRw52aPw96hTZ/6/k544jW3MKn3tz5DoVc/dC/uGhvkboySO3TrKrJ3ImnLsawl5euUuLEZtCF5Cri2tg8kA==}
-
-  '@ember-data/store@5.9.1':
-    resolution: {integrity: sha512-Q3gkebyvreH/q3WPyXGcyulWh/PGOg7TLZSNdDvt5lkGcRzatyXLmcbs991jJTjgRUAnf7QeiaY8KDHNr9tRpA==}
-    peerDependencies:
-      '@ember-data/tracking': 5.9.1
-      '@ember/test-waiters': ^3.1.0 || ^4.0.0
-    peerDependenciesMeta:
-      '@ember-data/tracking':
-        optional: true
-      '@ember/test-waiters':
-        optional: true
-
-  '@ember-data/tracking@5.9.1':
-    resolution: {integrity: sha512-F7wvBpDChgd/rStNga0HzZ9IDI/CIwseFXObQJq+8brvZ33Ee3rJL/ChC5hMX+IPZVs9l1JfKnmjyZ2L8Ey92Q==}
-    deprecated: Use @warp-drive/ember
-    peerDependencies:
-      '@ember/test-waiters': ^3.1.0 || ^4.0.0
 
   '@ember-tooling/blueprint-blueprint@0.3.0':
     resolution: {integrity: sha512-9mwMGda8OC9oEJbvxnXX1DT5ZFR6YQumfmPwV+uUJCbGsaUkgr1UeTkcpgdL+Izvb4kjF/+BWcOtnaSvmR7Yig==}
@@ -1451,9 +1408,6 @@ packages:
 
   '@ember/app-blueprint@7.5.1':
     resolution: {integrity: sha512-CkkTdaJUYROBlL+fw+RTcxGVSigGWVziMU13iL/lTa5cO4yFe2CfY3mc0WwzP6CFMnKvy4ZqvSgmwh/mp+FF3Q==}
-
-  '@ember/edition-utils@1.2.0':
-    resolution: {integrity: sha512-VmVq/8saCaPdesQmftPqbFtxJWrzxNGSQ+e8x8LLe3Hjm36pJ04Q8LeORGZkAeOhldoUX9seLGmSaHeXkIqoog==}
 
   '@ember/optional-features@3.0.0':
     resolution: {integrity: sha512-HMQqZoBb16I4NyHfQglIYjopSG6folcEJah2WPa0FuolWRA/8cS5ozQmFK5BQx7cijTQJxj6viLpQK9KrXuYdw==}
@@ -2105,18 +2059,6 @@ packages:
     resolution: {integrity: sha512-F5z53uvRIF4dYfFfJP3a2Cqg+4P1dgJchJsFnsZE0eZp0LK8X7g2J0CsJHRgns+skpXOlM7n5vFGwkWCWj8qJg==}
     engines: {node: 12.* || >= 14}
 
-  '@manypkg/find-root@3.1.0':
-    resolution: {integrity: sha512-BcSqCyKhBVZ5YkSzOiheMCV41kqAFptW6xGqYSTjkVTl9XQpr+pqHhwgGCOHQtjDCv7Is6EFyA14Sm5GVbVABA==}
-    engines: {node: '>=20.0.0'}
-
-  '@manypkg/get-packages@3.1.0':
-    resolution: {integrity: sha512-0TbBVyvPrP7xGYBI/cP8UP+yl/z+HtbTttAD7FMAJgn/kXOTwh5/60TsqP9ZYY710forNfyV0N8P/IE/ujGZJg==}
-    engines: {node: '>=20.0.0'}
-
-  '@manypkg/tools@2.1.2':
-    resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
-    engines: {node: '>=20.0.0'}
-
   '@napi-rs/wasm-runtime@1.3.0':
     resolution: {integrity: sha512-S3gO1nTb64lybyfaHQ4MCRqCvNK34ikSCjkd56vZfSYbOpAHJ+C8Word1j98tZ2J0U8Ao8tG/d4uhSusnNbjNA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
@@ -2186,56 +2128,48 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@oxc-parser/binding-linux-arm64-musl@0.130.0':
     resolution: {integrity: sha512-EiJ/gC0ljbcwVpycC8YWw6ggMbtsPX8XMOt0mPx0aqWeMsNR+L9m05Flbvd5T+GlivG+GkSWQL7tM9SRFpM/dw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@oxc-parser/binding-linux-ppc64-gnu@0.130.0':
     resolution: {integrity: sha512-b+h/lsLLurp756dMGizNs5uPaJfyEdWrTcV5t8M609jWm1DEHB1StpRXCkyvwtkJx3m+qL5BNQ0dEKan/4yGFA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
-    libc: [glibc]
 
   '@oxc-parser/binding-linux-riscv64-gnu@0.130.0':
     resolution: {integrity: sha512-O19Cil83XAyjEFfo8WhkMwY58ALqZ7ckjGL+25mjMIuF84urWBeANH0FC8B8BsSSygWU3/1aY3ADdDbp+wlBnw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
-    libc: [glibc]
 
   '@oxc-parser/binding-linux-riscv64-musl@0.130.0':
     resolution: {integrity: sha512-BgXRVC0+83n3YzCscLQjj6nbyeBIVeZYPTI4fFMAE4WNm2+4RXhWp03IVizL7esIz36kgmT48aebk1iM+cs8sw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
-    libc: [musl]
 
   '@oxc-parser/binding-linux-s390x-gnu@0.130.0':
     resolution: {integrity: sha512-6tJz0xvnGhsokE7N1WlUSBXibpYmT9xSJFS1Ce41Km/+8gQvdlW8MLhRv8PD0L7ix8vRG0FDDepp3jdOFzdVdw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
-    libc: [glibc]
 
   '@oxc-parser/binding-linux-x64-gnu@0.130.0':
     resolution: {integrity: sha512-9aCWj83dp3heTQGmGnZGdIWgxjZrr/7VQ0TGFHH5PKByxJKF2Hcr4qvaSUHhhGEa3MSsDjTL1YDP8RAgdL5/Cg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@oxc-parser/binding-linux-x64-musl@0.130.0':
     resolution: {integrity: sha512-afXt87aZBqrUVli8TB/I8H1G50RDWcwirjWtXGXYqJ2ZqWEiErH7V72j3LUSDZaivmtu2OLX0KQ/mbhP81mr7A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@oxc-parser/binding-openharmony-arm64@0.130.0':
     resolution: {integrity: sha512-I0NCrZV/YZuCGWgqwNN/GO/iXlLF2z+Wgc7u+Aa9N4P51oYeIa0XT+zVBUne4csO9GqxskXgI4g8JzzWGRpfOw==}
@@ -2329,42 +2263,36 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@rolldown/binding-linux-arm64-musl@1.4.0':
     resolution: {integrity: sha512-m82cq/8eVjEwNHiqY50PWlMUH7H41PJVuj4B5i6oHjRLvst5uelqfE4ssd+pOcRW0bFn4cyzZ50gXimZghlwSg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@rolldown/binding-linux-ppc64-gnu@1.4.0':
     resolution: {integrity: sha512-PE0c4F0YSFEu8Ce0QnCoI63gtFQqT2WrJM2PGN3lcR0iXL6CNLMx9h2NrGf4nOWurIvjKBUx8SJ0ol11jNvj+Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
-    libc: [glibc]
 
   '@rolldown/binding-linux-s390x-gnu@1.4.0':
     resolution: {integrity: sha512-dZdyz6Jopus+HPoGUnFu+y2zJoBdueWw+WV1B3nOaKi//sUnxp6gjLNYlb/srfPnFR/aSX4n3JbdhclzZgDRDA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
-    libc: [glibc]
 
   '@rolldown/binding-linux-x64-gnu@1.4.0':
     resolution: {integrity: sha512-ORhO42q6+vHmpu9jns2WB3WoBYGLJLJYqtFJLRow0J+WqdGls0W6WTfYIPS6U0/j4JRzkcdH/KEAi1Pa83mcjQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@rolldown/binding-linux-x64-musl@1.4.0':
     resolution: {integrity: sha512-7vfFdVAExGFf2Kh9RDJKtID/M/p/BDohXjWXHonANmFu+cPgYqpTFjsm7KgBkKnBo1LYcz4yTn1QISl+W9GGzw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@rolldown/binding-openharmony-arm64@1.4.0':
     resolution: {integrity: sha512-xR9cPk5OrPYlvVfbnI9VdomeeGweeuVAlcZ+KepplkhRkmG3+ySWW7tAvdPCfH0qXprZUSYUrK5zeGH8/YsyEw==}
@@ -2448,79 +2376,66 @@ packages:
     resolution: {integrity: sha512-t4ONHboXi/3E0rT6OZl1pKbl2Vgxf9vJfWgmUoCEVQVxhW6Cw/c8I6hbbu7DAvgp82RKiH7TpLwxnJeKv2pbsw==}
     cpu: [arm]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-arm-musleabihf@4.59.0':
     resolution: {integrity: sha512-CikFT7aYPA2ufMD086cVORBYGHffBo4K8MQ4uPS/ZnY54GKj36i196u8U+aDVT2LX4eSMbyHtyOh7D7Zvk2VvA==}
     cpu: [arm]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-arm64-gnu@4.59.0':
     resolution: {integrity: sha512-jYgUGk5aLd1nUb1CtQ8E+t5JhLc9x5WdBKew9ZgAXg7DBk0ZHErLHdXM24rfX+bKrFe+Xp5YuJo54I5HFjGDAA==}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-arm64-musl@4.59.0':
     resolution: {integrity: sha512-peZRVEdnFWZ5Bh2KeumKG9ty7aCXzzEsHShOZEFiCQlDEepP1dpUl/SrUNXNg13UmZl+gzVDPsiCwnV1uI0RUA==}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-loong64-gnu@4.59.0':
     resolution: {integrity: sha512-gbUSW/97f7+r4gHy3Jlup8zDG190AuodsWnNiXErp9mT90iCy9NKKU0Xwx5k8VlRAIV2uU9CsMnEFg/xXaOfXg==}
     cpu: [loong64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-loong64-musl@4.59.0':
     resolution: {integrity: sha512-yTRONe79E+o0FWFijasoTjtzG9EBedFXJMl888NBEDCDV9I2wGbFFfJQQe63OijbFCUZqxpHz1GzpbtSFikJ4Q==}
     cpu: [loong64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-ppc64-gnu@4.59.0':
     resolution: {integrity: sha512-sw1o3tfyk12k3OEpRddF68a1unZ5VCN7zoTNtSn2KndUE+ea3m3ROOKRCZxEpmT9nsGnogpFP9x6mnLTCaoLkA==}
     cpu: [ppc64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-ppc64-musl@4.59.0':
     resolution: {integrity: sha512-+2kLtQ4xT3AiIxkzFVFXfsmlZiG5FXYW7ZyIIvGA7Bdeuh9Z0aN4hVyXS/G1E9bTP/vqszNIN/pUKCk/BTHsKA==}
     cpu: [ppc64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-riscv64-gnu@4.59.0':
     resolution: {integrity: sha512-NDYMpsXYJJaj+I7UdwIuHHNxXZ/b/N2hR15NyH3m2qAtb/hHPA4g4SuuvrdxetTdndfj9b1WOmy73kcPRoERUg==}
     cpu: [riscv64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-riscv64-musl@4.59.0':
     resolution: {integrity: sha512-nLckB8WOqHIf1bhymk+oHxvM9D3tyPndZH8i8+35p/1YiVoVswPid2yLzgX7ZJP0KQvnkhM4H6QZ5m0LzbyIAg==}
     cpu: [riscv64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-s390x-gnu@4.59.0':
     resolution: {integrity: sha512-oF87Ie3uAIvORFBpwnCvUzdeYUqi2wY6jRFWJAy1qus/udHFYIkplYRW+wo+GRUP4sKzYdmE1Y3+rY5Gc4ZO+w==}
     cpu: [s390x]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-x64-gnu@4.59.0':
     resolution: {integrity: sha512-3AHmtQq/ppNuUspKAlvA8HtLybkDflkMuLK4DPo77DfthRb71V84/c4MlWJXixZz4uruIH4uaa07IqoAkG64fg==}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-x64-musl@4.59.0':
     resolution: {integrity: sha512-2UdiwS/9cTAx7qIUZB/fWtToJwvt0Vbo0zmnYt7ED35KPg13Q0ym1g442THLC7VyI6JfYTP4PiSOWyoMdV2/xg==}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-openbsd-x64@4.59.0':
     resolution: {integrity: sha512-M3bLRAVk6GOwFlPTIxVBSYKUaqfLrn8l0psKinkCFxl4lQvOSz8ZrKDz2gxcBwHFpci0B6rttydI4IpS4IS/jQ==}
@@ -2622,9 +2537,6 @@ packages:
   '@warp-drive/build-config@5.9.1':
     resolution: {integrity: sha512-atPMCxb1S3jR1IF0v8XNWujiAztnNwubJicQABA2vBL2cdw2Or/xce2KyCvGZh1rJEQy1NkCeIQRCs7O1UO5OA==}
 
-  '@warp-drive/core-types@5.9.1':
-    resolution: {integrity: sha512-8nXkD/27WYMILXrWzXeL6yGDUmGveiT8Lporjr4mvdJiwP+/US2kwyxkQuLm2da5iRyXIcxFI2L7vD+jpa2U3g==}
-
   '@warp-drive/core@5.9.1':
     resolution: {integrity: sha512-7HJ6G4+mmTjya8+qOh31KDWQ2uELuwcOtRGDVE7qTzhOzDiFpAMbK87LlK+5I+tw++NqKfriA1X3DbquCoxMVQ==}
 
@@ -2641,12 +2553,6 @@ packages:
     resolution: {integrity: sha512-pzAs7rtYHg4idgONBjdPIf4HMJHMxTqn4WMHUkUQbCB4lOsNyvlDLKFSXTuclP6odqfGJVgkqlr4CLDK0Nbdww==}
     peerDependencies:
       '@warp-drive/core': 5.9.1
-
-  '@warp-drive/legacy@5.9.1':
-    resolution: {integrity: sha512-OtQuzBFsMt54Es+xsoWIxgEM6+NN0VW1Ta5/WYcxJ9hpAJIq80L6+Ras02jxAUtDukuEA5OON83dsMhh8FEJYg==}
-    peerDependencies:
-      '@warp-drive/core': 5.9.1
-      '@warp-drive/utilities': 5.9.1
 
   '@warp-drive/utilities@5.9.1':
     resolution: {integrity: sha512-3ECkyc3K6pdfzxBrMUDHHT6zAoS0eTL7mNy9F5FYqL0cfsQI0YR+gV0lvJFLK4zPaxm1OVwGoMohFPGrMHiUaA==}
@@ -2836,9 +2742,6 @@ packages:
 
   array-equal@1.0.2:
     resolution: {integrity: sha512-gUHx76KtnhEgB3HOuFYiCm3FIdEs6ocM2asHvNTkfu/Y09qQVrrVVaOKENmS2KkSaGoxgXNqC+ZVtR/n0MOkSA==}
-
-  array-timsort@1.0.3:
-    resolution: {integrity: sha512-/+3GRL7dDAGEfM6TseQk/U+mi18TU2Ms9I3UlLdUMhz2hbvGNTKdj9xniwXfUqgYhHxRx0+8UnKkvlNwVU+cWQ==}
 
   array-union@2.1.0:
     resolution: {integrity: sha512-HGyxoOTYUyCM6stUe6EJgnd4EoewAI7zMdfqO+kGjnlZmBDz/cR5pf8r/cR4Wq60sL/p0IkcjUEEPwS3GFrIyw==}
@@ -3328,10 +3231,6 @@ packages:
     resolution: {integrity: sha512-QrWXB+ZQSVPmIWIhtEO9H+gwHaMGYiF5ChvoJ+K9ZGHG/sVsa6yiesAD1GC/x46sET00Xlwo1u49RVVVzvcSkw==}
     engines: {node: '>= 10'}
 
-  comment-json@5.0.0:
-    resolution: {integrity: sha512-uiqLcOiVDJtBP8WGkZHEP+FZIhTzP1dxvn59EfoYUi9gqupjrBWVQkO2atDrbnKPwLeotFYDsuNb26uBMqB+hw==}
-    engines: {node: '>= 6'}
-
   common-ancestor-path@1.0.1:
     resolution: {integrity: sha512-L3sHRo1pXXEqX8VU28kfgUY+YGsk09hPqZiZmLacNib6XNTCM8ubYeT7ryXQw8asB1sKgcU5lkB7ONug08aB8w==}
 
@@ -3794,18 +3693,6 @@ packages:
     engines: {node: '>= 22.22.0'}
     hasBin: true
 
-  ember-data@5.9.1:
-    resolution: {integrity: sha512-RL1K+/H32ym84q2TX5iBdqLoZ/yIVgDMOBy8DZpNUjfVNBSUC1tCuFAtF07vA1EH71CJlqUfVUXQqR17oNpeQQ==}
-    peerDependencies:
-      '@ember/test-helpers': ^3.3.0 || ^4.0.4 || ^5.1.0
-      '@ember/test-waiters': ^3.1.0 || ^4.0.0
-      qunit: ^2.26.0
-    peerDependenciesMeta:
-      '@ember/test-helpers':
-        optional: true
-      qunit:
-        optional: true
-
   ember-eslint-parser@0.16.1:
     resolution: {integrity: sha512-1FSGhbknZwYG3nz3HK30lim4xVxM0B42ps5dOtrFrzz9cbdMtR5K+ftlOsfFjRLU7gL66zCJVVnsF1VuVlBSZg==}
     engines: {node: '>=16.0.0'}
@@ -3845,12 +3732,12 @@ packages:
   ember-rfc176-data@0.3.18:
     resolution: {integrity: sha512-JtuLoYGSjay1W3MQAxt3eINWXNYYQliK90tLwtb8aeCuQK8zKGCRbBodVIrkcTqshULMnRuTOS6t1P7oQk3g6Q==}
 
-  ember-router-generator@2.0.0:
-    resolution: {integrity: sha512-89oVHVJwmLDvGvAUWgS87KpBoRhy3aZ6U0Ql6HOmU4TrPkyaa8pM0W81wj9cIwjYprcQtN9EwzZMHnq46+oUyw==}
+  ember-router-generator@2.0.1:
+    resolution: {integrity: sha512-C7uR6fhxI4lom3CO8aAiRoQSnttU2N7UAUbX0AAjIP1LJPi4UUnuMglsQ2BNCSM7d5vnwgYqfuq/uQ3EO1afuw==}
     engines: {node: 8.* || 10.* || >= 12}
 
-  ember-source@7.4.2:
-    resolution: {integrity: sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==}
+  ember-source@7.5.0:
+    resolution: {integrity: sha512-Fbyk2KhEk53tRnV/sIvwhdyOQv7PhZVjO6HUqB8sd2y9TrD4oI6OG5V1ZDCBYECnJWmIxAATVUah1XfTg2HeUg==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
@@ -4947,9 +4834,6 @@ packages:
     resolution: {integrity: sha512-7vuh85V5cdDofPyxn58nrPjBktZo0u9x1g8WtjQol+jZDaE+fhN+cIvTj11GndBnMnyfrUOG1sZQxCdjKh+DKg==}
     engines: {node: '>= 10.13.0'}
 
-  jju@1.4.0:
-    resolution: {integrity: sha512-8wb9Yw966OSxApiCt0K3yNJL8pnNeIv+OEq2YMidz4FKP6nonSRoOXc80iXY4JaN2FC11B9qsNmDsm+ZOfMROA==}
-
   js-string-escape@1.0.1:
     resolution: {integrity: sha512-Smw4xcfIQ5LVjAOuJCvN/zIodzA/BBSsluuoSykP+lUvScIi4U6RJLfwHet5cxFnCswUjISV8oAXaqaJDY3chg==}
     engines: {node: '>= 0.8'}
@@ -5091,28 +4975,24 @@ packages:
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   lightningcss-linux-arm64-musl@1.33.0:
     resolution: {integrity: sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ==}
     engines: {node: '>= 12.0.0'}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   lightningcss-linux-x64-gnu@1.33.0:
     resolution: {integrity: sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg==}
     engines: {node: '>= 12.0.0'}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   lightningcss-linux-x64-musl@1.33.0:
     resolution: {integrity: sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw==}
     engines: {node: '>= 12.0.0'}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   lightningcss-win32-arm64-msvc@1.33.0:
     resolution: {integrity: sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA==}
@@ -5852,8 +5732,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  recast@0.18.10:
-    resolution: {integrity: sha512-XNvYvkfdAN9QewbrxeTOjgINkdY/odTgTS56ZNEWL9Ml0weT4T3sFtvnTuF+Gxyu46ANcRm1ntrF6F5LAJPAaQ==}
+  recast@0.19.1:
+    resolution: {integrity: sha512-8FCjrBxjeEU2O6I+2hyHyBFH1siJbMBLwIRvVr1T3FD2cL754sOaJDsJ/8h3xYltasbJ8jqWRIhMuDGBSiSbjw==}
     engines: {node: '>= 4'}
 
   redeyed@1.0.1:
@@ -6185,11 +6065,8 @@ packages:
   silent-error@1.1.1:
     resolution: {integrity: sha512-n4iEKyNcg4v6/jpb3c0/iyH2G1nzUNl7Gpqtn/mHIJK9S/q/7MCfoO4rwVOoO59qPFIc0hVHvMbiOJ0NdtxKKw==}
 
-  simple-html-tokenizer@0.5.11:
-    resolution: {integrity: sha512-C2WEK/Z3HoSFbYq8tI7ni3eOo/NneSPRoPpcM7WdLjFOArFuyXEjAoCdOC3DgMfRyziZQ1hCNR4mrNdWEvD0og==}
-
-  simple-html-tokenizer@1.0.0:
-    resolution: {integrity: sha512-ydo9dHOcttfRxVWBglPk7jcBucsuva2zN+5SmUO5eXgUBlxFCZ9CwYEpF30ESzfKsckimVQE+GIbfsgM3mgSdQ==}
+  simple-html-tokenizer@1.0.1:
+    resolution: {integrity: sha512-cqZBK+fihTxHqnmJqNwu8yA/0ZHywi98QpfPgNJco/1TGpTdjWHUGLgGofKO9rYIdUjbrSH7pGxpmX5N4PjMbw==}
     engines: {node: '>= 20.19'}
 
   slash@3.0.0:
@@ -6778,10 +6655,6 @@ packages:
   walker@1.0.8:
     resolution: {integrity: sha512-ts/8E8l5b7kY0vlWLewOkDXMmPdLcVV4GmOQLyxuSswIJsweeFZtAsMF7k1Nszz+TYBQrlYRmzOnr398y1JemQ==}
 
-  warp-drive@0.2.1:
-    resolution: {integrity: sha512-53UOA9HFdyOm6WvT7nt2OTvVvHRRTKBh+svR4jXOdocErUJ+bvfsWia4994D+hqJVdI/B9m5z4wBDBRPd13SmA==}
-    hasBin: true
-
   watch-detector@1.0.3:
     resolution: {integrity: sha512-c9gP6tfJ8vK+eH84IF4+8r4Z/g2KhRc+XwLGl208tAIHR1mz0o7zy5Hkm+4XpACh8lNp9/EHqXHIQkw2nBbdYA==}
     engines: {node: '>= 8'}
@@ -7196,7 +7069,7 @@ snapshots:
       '@babel/core': 7.29.19
       '@babel/helper-annotate-as-pure': 7.29.17
       '@babel/helper-wrap-function': 7.29.15
-      '@babel/traverse': 7.29.15
+      '@babel/traverse': 7.29.18
     transitivePeerDependencies:
       - supports-color
 
@@ -7220,7 +7093,7 @@ snapshots:
 
   '@babel/helper-skip-transparent-expression-wrappers@7.29.13':
     dependencies:
-      '@babel/traverse': 7.29.15
+      '@babel/traverse': 7.29.18
       '@babel/types': 7.29.18
     transitivePeerDependencies:
       - supports-color
@@ -7256,7 +7129,7 @@ snapshots:
   '@babel/helper-wrap-function@7.29.15':
     dependencies:
       '@babel/template': 7.29.17
-      '@babel/traverse': 7.29.15
+      '@babel/traverse': 7.29.18
       '@babel/types': 7.29.18
     transitivePeerDependencies:
       - supports-color
@@ -7298,7 +7171,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7376,7 +7249,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7493,7 +7366,7 @@ snapshots:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-remap-async-to-generator': 7.29.7(@babel/core@7.29.19)
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7580,7 +7453,7 @@ snapshots:
       '@babel/helper-globals': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-replace-supers': 7.29.7(@babel/core@7.29.19)
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7618,7 +7491,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.19
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7774,7 +7647,7 @@ snapshots:
       '@babel/core': 7.29.19
       '@babel/helper-compilation-targets': 7.29.17
       '@babel/helper-plugin-utils': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7872,7 +7745,7 @@ snapshots:
       '@babel/helper-module-transforms': 7.29.17(@babel/core@7.29.19)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -7980,7 +7853,7 @@ snapshots:
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/plugin-transform-destructuring': 7.29.13(@babel/core@7.29.19)
       '@babel/plugin-transform-parameters': 7.29.7(@babel/core@7.29.19)
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.15
     transitivePeerDependencies:
       - supports-color
 
@@ -8636,126 +8509,7 @@ snapshots:
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 
-  '@ember-data/adapter@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/legacy': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))(@warp-drive/utilities@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19)))
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-      warp-drive: 0.2.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/debug@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@ember/edition-utils': 1.2.0
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/graph@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/json-api@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/json-api': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/legacy-compat@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/legacy': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))(@warp-drive/utilities@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19)))
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/model@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/legacy': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))(@warp-drive/utilities@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19)))
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-      warp-drive: 0.2.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/request-utils@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/request@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
   '@ember-data/rfc395-data@0.0.4': {}
-
-  '@ember-data/serializer@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/legacy': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))(@warp-drive/utilities@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19)))
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-      warp-drive: 0.2.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/store@5.9.1(@babel/core@7.29.19)(@ember-data/tracking@5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2))(@ember/test-waiters@4.1.2)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-    optionalDependencies:
-      '@ember-data/tracking': 5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2)
-      '@ember/test-waiters': 4.1.2
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@ember-data/tracking@5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2)':
-    dependencies:
-      '@ember/test-waiters': 4.1.2
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
 
   '@ember-tooling/blueprint-blueprint@0.3.0': {}
 
@@ -8811,8 +8565,6 @@ snapshots:
       ember-cli-string-utils: 1.1.0
       lodash: 4.18.1
       walk-sync: 4.0.2
-
-  '@ember/edition-utils@1.2.0': {}
 
   '@ember/optional-features@3.0.0(@types/node@26.6.12)':
     dependencies:
@@ -9201,7 +8953,7 @@ snapshots:
 
   '@glimmer/syntax@0.97.0':
     dependencies:
-      simple-html-tokenizer: 1.0.0
+      simple-html-tokenizer: 1.0.1
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -9534,21 +9286,6 @@ snapshots:
       tslib: 2.8.1
       upath: 2.0.1
 
-  '@manypkg/find-root@3.1.0':
-    dependencies:
-      '@manypkg/tools': 2.1.2
-
-  '@manypkg/get-packages@3.1.0':
-    dependencies:
-      '@manypkg/find-root': 3.1.0
-      '@manypkg/tools': 2.1.2
-
-  '@manypkg/tools@2.1.2':
-    dependencies:
-      jju: 1.4.0
-      tinyglobby: 0.2.17
-      yaml: 2.9.1
-
   '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)':
     dependencies:
       '@emnapi/core': 1.10.0
@@ -9877,15 +9614,6 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  '@warp-drive/core-types@5.9.1(@babel/core@7.29.19)':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
   '@warp-drive/core@5.9.1(@babel/core@7.29.19)':
     dependencies:
       '@embroider/macros': 1.21.4(@babel/core@7.29.19)
@@ -9911,16 +9639,6 @@ snapshots:
       '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
       fuse.js: 7.5.0
       json-to-ast: 2.1.0
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@warp-drive/legacy@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))(@warp-drive/utilities@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19)))':
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
@@ -10118,8 +9836,6 @@ snapshots:
       is-array-buffer: 3.0.5
 
   array-equal@1.0.2: {}
-
-  array-timsort@1.0.3: {}
 
   array-union@2.1.0: {}
 
@@ -10805,11 +10521,6 @@ snapshots:
 
   commander@7.2.0: {}
 
-  comment-json@5.0.0:
-    dependencies:
-      array-timsort: 1.0.3
-      esprima: 4.0.1
-
   common-ancestor-path@1.0.1: {}
 
   commondir@1.0.1: {}
@@ -11344,38 +11055,6 @@ snapshots:
       - walrus
       - whiskers
 
-  ember-data@5.9.1(@babel/core@7.29.19)(@ember/test-helpers@5.8.1(@babel/core@7.29.19))(@ember/test-waiters@4.1.2)(qunit@2.26.0):
-    dependencies:
-      '@ember-data/adapter': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/debug': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/graph': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/json-api': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/legacy-compat': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/model': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/request': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/request-utils': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/serializer': 5.9.1(@babel/core@7.29.19)
-      '@ember-data/store': 5.9.1(@babel/core@7.29.19)(@ember-data/tracking@5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2))(@ember/test-waiters@4.1.2)
-      '@ember-data/tracking': 5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2)
-      '@ember/edition-utils': 1.2.0
-      '@ember/test-waiters': 4.1.2
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/core-types': 5.9.1(@babel/core@7.29.19)
-      '@warp-drive/ember': 5.9.1(@babel/core@7.29.19)(@ember/test-waiters@4.1.2)
-      '@warp-drive/json-api': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-      '@warp-drive/legacy': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))(@warp-drive/utilities@5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19)))
-      '@warp-drive/utilities': 5.9.1(@babel/core@7.29.19)(@warp-drive/core@5.9.1(@babel/core@7.29.19))
-    optionalDependencies:
-      '@ember/test-helpers': 5.8.1(@babel/core@7.29.19)
-      qunit: 2.26.0
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - ember-inflector
-      - ember-provide-consume-context
-      - supports-color
-
   ember-eslint-parser@0.16.1(@babel/eslint-parser@8.1.7(@babel/core@7.29.19)(eslint@10.17.0))(typescript@5.9.3):
     dependencies:
       '@glimmer/syntax': 0.97.0
@@ -11398,9 +11077,9 @@ snapshots:
       content-tag: 4.3.0
       oxc-parser: 0.130.0
 
-  ember-load-initializers@3.0.1(ember-source@7.4.2(@glimmer/component@2.2.1)):
+  ember-load-initializers@3.0.1(ember-source@7.5.0(@glimmer/component@2.2.1)):
     dependencies:
-      ember-source: 7.4.2(@glimmer/component@2.2.1)
+      ember-source: 7.5.0(@glimmer/component@2.2.1)
 
   ember-modifier@4.3.0(@babel/core@7.29.19):
     dependencies:
@@ -11426,15 +11105,15 @@ snapshots:
 
   ember-rfc176-data@0.3.18: {}
 
-  ember-router-generator@2.0.0:
+  ember-router-generator@2.0.1:
     dependencies:
       '@babel/parser': 7.29.19
       '@babel/traverse': 7.29.18
-      recast: 0.18.10
+      recast: 0.19.1
     transitivePeerDependencies:
       - supports-color
 
-  ember-source@7.4.2(@glimmer/component@2.2.1):
+  ember-source@7.5.0(@glimmer/component@2.2.1):
     dependencies:
       '@babel/core': 7.29.19
       '@embroider/addon-shim': 1.11.0
@@ -11448,12 +11127,12 @@ snapshots:
       ember-cli-path-utils: 1.0.0
       ember-cli-string-utils: 1.1.0
       ember-cli-typescript-blueprint-polyfill: 0.1.0
-      ember-router-generator: 2.0.0
+      ember-router-generator: 2.0.1
       inflection: 2.0.1
       route-recognizer: 0.3.4
       semver: 7.8.6
       silent-error: 1.1.1
-      simple-html-tokenizer: 0.5.11
+      simple-html-tokenizer: 1.0.1
     transitivePeerDependencies:
       - supports-color
 
@@ -12781,8 +12460,6 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jju@1.4.0: {}
-
   js-string-escape@1.0.1: {}
 
   js-tokens@10.0.2: {}
@@ -13645,7 +13322,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  recast@0.18.10:
+  recast@0.19.1:
     dependencies:
       ast-types: 0.13.3
       esprima: 4.0.1
@@ -14074,9 +13751,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  simple-html-tokenizer@0.5.11: {}
-
-  simple-html-tokenizer@1.0.0: {}
+  simple-html-tokenizer@1.0.1: {}
 
   slash@3.0.0: {}
 
@@ -14789,20 +14464,6 @@ snapshots:
   walker@1.0.8:
     dependencies:
       makeerror: 1.0.12
-
-  warp-drive@0.2.1(@babel/core@7.29.19):
-    dependencies:
-      '@embroider/macros': 1.21.4(@babel/core@7.29.19)
-      '@manypkg/get-packages': 3.1.0
-      '@warp-drive/core': 5.9.1(@babel/core@7.29.19)
-      comment-json: 5.0.0
-      debug: 4.4.3
-      inflection: 3.0.2
-      semver: 7.8.6
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
 
   watch-detector@1.0.3:
     dependencies:

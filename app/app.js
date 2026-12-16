@@ -4,6 +4,7 @@ import Resolver from 'ember-resolver';
 import loadInitializers from 'ember-load-initializers';
 import config from 'super-rentals/config/environment';
 import { importSync, isDevelopingApp, macroCondition } from '@embroider/macros';
+import '@warp-drive/ember/install';
 import setupInspector from '@embroider/legacy-inspector-support/ember-source-4.12';
 
 if (macroCondition(isDevelopingApp())) {
@@ -18,7 +19,7 @@ export default class App extends Application {
 }
 
 loadInitializers(App, config.modulePrefix, compatModules);
-import { setBuildURLConfig } from '@ember-data/request-utils';
+import { setBuildURLConfig } from '@warp-drive/utilities';
 
 setBuildURLConfig({
   namespace: 'api',
