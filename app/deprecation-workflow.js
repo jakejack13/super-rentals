@@ -8,7 +8,7 @@ setupDeprecationWorkflow({
     false by default, but if a developer / team wants to be more aggressive about being proactive with
     handling their deprecations, this should be set to "true"
   */
-  throwOnUnhandled: false,
+  throwOnUnhandled: true,
   workflow: [
     /* ... handlers ... */
     /* to generate this list, run your app for a while (or run the test suite),
