@@ -12,8 +12,8 @@ importers:
         specifier: ^7.29.20
         version: 7.29.20
       '@babel/eslint-parser':
-        specifier: ^8.1.7
-        version: 8.1.7(@babel/core@7.29.20)(eslint@10.17.0)
+        specifier: ^8.1.8
+        version: 8.1.8(@babel/core@7.29.20)(eslint@10.17.0)
       '@babel/plugin-transform-runtime':
         specifier: ^7.29.18
         version: 7.29.18(@babel/core@7.29.20)
@@ -127,7 +127,7 @@ importers:
         version: 10.2.0(eslint@10.17.0)
       eslint-plugin-ember:
         specifier: ^13.11.13
-        version: 13.11.13(@babel/eslint-parser@8.1.7(@babel/core@7.29.20)(eslint@10.17.0))(eslint@10.17.0)(typescript@5.9.3)
+        version: 13.11.13(@babel/eslint-parser@8.1.8(@babel/core@7.29.20)(eslint@10.17.0))(eslint@10.17.0)(typescript@5.9.3)
       eslint-plugin-n:
         specifier: ^18.6.0
         version: 18.6.0(eslint@10.17.0)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
@@ -194,8 +194,8 @@ packages:
     resolution: {integrity: sha512-jtsdQMo4rwKb5Bejuwd/gcKTD5KXN+SlTb2mFLoF0zOaX6S7J6szGR7ikBN2ZTc/P7ThlJXl+hY0Ffwp07SE0A==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/eslint-parser@8.1.7':
-    resolution: {integrity: sha512-yIpiffZ/vomatGRl2fDpc64hQoZclblHyo4V/xgW24y9oKG6D/JFBYvNYkb1FP3A2qvRm+3jlIdASnzCCWy7wg==}
+  '@babel/eslint-parser@8.1.8':
+    resolution: {integrity: sha512-PZPbPEMsiDYm/7XkqDTZIrwtDc7EI2uy9xM1jGH4WCfvB5wQ8u+2ZTYx+KYkD1e5Ys4k9Qf+SPbhKsifw4kLDQ==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       '@babel/core': ^8.0.0
@@ -6930,7 +6930,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/eslint-parser@8.1.7(@babel/core@7.29.20)(eslint@10.17.0)':
+  '@babel/eslint-parser@8.1.8(@babel/core@7.29.20)(eslint@10.17.0)':
     dependencies:
       '@babel/core': 7.29.20
       eslint: 10.17.0
@@ -11075,7 +11075,7 @@ snapshots:
       - walrus
       - whiskers
 
-  ember-eslint-parser@0.16.1(@babel/eslint-parser@8.1.7(@babel/core@7.29.20)(eslint@10.17.0))(typescript@5.9.3):
+  ember-eslint-parser@0.16.1(@babel/eslint-parser@8.1.8(@babel/core@7.29.20)(eslint@10.17.0))(typescript@5.9.3):
     dependencies:
       '@glimmer/syntax': 0.97.0
       '@typescript-eslint/tsconfig-utils': 8.76.0(typescript@5.9.3)
@@ -11086,7 +11086,7 @@ snapshots:
       mathml-tag-names: 4.0.0
       svg-tags: 1.0.0
     optionalDependencies:
-      '@babel/eslint-parser': 8.1.7(@babel/core@7.29.20)(eslint@10.17.0)
+      '@babel/eslint-parser': 8.1.8(@babel/core@7.29.20)(eslint@10.17.0)
     transitivePeerDependencies:
       - typescript
 
@@ -11368,14 +11368,14 @@ snapshots:
     dependencies:
       eslint: 10.17.0
 
-  eslint-plugin-ember@13.11.13(@babel/eslint-parser@8.1.7(@babel/core@7.29.20)(eslint@10.17.0))(eslint@10.17.0)(typescript@5.9.3):
+  eslint-plugin-ember@13.11.13(@babel/eslint-parser@8.1.8(@babel/core@7.29.20)(eslint@10.17.0))(eslint@10.17.0)(typescript@5.9.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
       axobject-query: 4.1.0
       css-tree: 3.2.1
       editorconfig: 3.0.2
-      ember-eslint-parser: 0.16.1(@babel/eslint-parser@8.1.7(@babel/core@7.29.20)(eslint@10.17.0))(typescript@5.9.3)
+      ember-eslint-parser: 0.16.1(@babel/eslint-parser@8.1.8(@babel/core@7.29.20)(eslint@10.17.0))(typescript@5.9.3)
       ember-rfc176-data: 0.3.18
       eslint: 10.17.0
       eslint-utils: 3.0.0(eslint@10.17.0)
