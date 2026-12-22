@@ -89,5 +89,18 @@
   "ember": {
     "edition": "octane"
   },
-  "packageManager": "pnpm@10.23.0+sha512.21c4e5698002ade97e4efe8b8b4a89a8de3c85a37919f957e7a0f30f38fbc5bbdd05980ffe29179b2fb6e6e691242e098d945d1601772cad0fef5fb6411e2a4b"
+  "packageManager": "pnpm@10.23.0+sha512.21c4e5698002ade97e4efe8b8b4a89a8de3c85a37919f957e7a0f30f38fbc5bbdd05980ffe29179b2fb6e6e691242e098d945d1601772cad0fef5fb6411e2a4b",
+  "pnpm": {
+    "overrides": {
+      "fast-uri@3": "^3.1.9",
+      "glob@13": "^14.0.6",
+      "minimatch@>=7 <11.0.10": "^11.0.10",
+      "nanoid@3": "^3.3.12",
+      "postcss@8": "^8.5.23",
+      "postcss-selector-parser@7": "^7.1.6",
+      "source-map-js@1": "^1.2.2",
+      "tmp@<0.2.6": "^0.2.6",
+      "webpack@5": "^5.104.1"
+    }
+  }
 }
